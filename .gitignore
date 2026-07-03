@@ -1,0 +1,24 @@
+﻿# Virtual environments
+.venv/
+.venv310/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Models and exports
+models/
+*.h5
+*.tflite
+*.onnx
+
+# Logs and temporary files
+*.log
+.env
+.envrc
+.vscode/
